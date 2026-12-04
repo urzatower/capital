@@ -1,27 +1,27 @@
 {
   "meta": {
     "name": "Urza Tower Capital LP",
-    "asof": "2026-12-02",
+    "asof": "2026-12-04",
     "currency": "USD",
     "source": "portfolio_ledger.json"
   },
   "summary": {
-    "nav": 23762.99,
+    "nav": 23665.87,
     "invested": 19986.52,
-    "perf_pct": 18.9,
+    "perf_pct": 18.41,
     "positions": 62,
     "marked": 62,
     "marked_pct": 100.0,
     "first_acq": "2024-06-06",
     "inception": "2024-11-01",
     "feed_start": "2024-02-08",
-    "asof": "2026-12-02",
-    "mwr_pct": 18.9,
-    "mwr_irr_pct": 40.32,
-    "twr_pct": 208.37,
-    "capital_years": 8233.0,
-    "avg_capital": 3308.14,
-    "bench_pct": 49.67
+    "asof": "2026-12-04",
+    "mwr_pct": 18.41,
+    "mwr_irr_pct": 39.19,
+    "twr_pct": 207.78,
+    "capital_years": 8342.0,
+    "avg_capital": 3344.58,
+    "bench_pct": 49.73
   },
   "series_columns": [
     "date",
@@ -2179,6 +2179,17 @@
       208.37,
       40.32,
       49.67
+    ],
+    [
+      "2026-12-04",
+      23127.15,
+      19986.52,
+      15.71,
+      62,
+      62,
+      207.78,
+      39.19,
+      49.73
     ]
   ],
   "buckets_columns": [
@@ -2191,26 +2202,26 @@
     [
       "Vintage / Legacy sealed",
       7428.23,
-      8864.89,
-      19.34
+      8815.77,
+      18.68
     ],
     [
       "The Hobbit",
       4576.14,
-      3638.22,
-      -20.5
+      3690.51,
+      -19.35
     ],
     [
       "LOTR: Tales of Middle-earth",
       3457.86,
-      7546.53,
-      118.24
+      7444.64,
+      115.3
     ],
     [
       "Marvel Super Heroes",
       1287.55,
-      1077.87,
-      -16.29
+      1081.57,
+      -16.0
     ],
     [
       "Phyrexia: All Will Be One",
@@ -2221,14 +2232,14 @@
     [
       "Reality Fracture",
       791.74,
-      507.43,
-      -35.91
+      501.77,
+      -36.62
     ],
     [
       "Secret Lair x MSCHF",
       413.39,
-      145.24,
-      -64.87
+      144.08,
+      -65.15
     ],
     [
       "Other collectibles",
@@ -2239,19 +2250,19 @@
     [
       "Sorcery: Contested Realm",
       187.2,
-      165.0,
-      -11.86
+      168.83,
+      -9.81
     ],
     [
       "March of the Machine",
       146.89,
-      144.32,
-      -1.75
+      145.22,
+      -1.14
     ],
     [
       "Pokemon",
       144.97,
-      49.99,
+      49.98,
       -65.52
     ],
     [
@@ -2278,8 +2289,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       2591.93,
-      6554.5,
-      152.88,
+      6453.74,
+      148.99,
       "2025-09-29",
       true,
       "TCGplayer market price"
@@ -2300,8 +2311,8 @@
       "Vintage / Legacy sealed",
       1,
       1150.0,
-      1599.99,
-      39.13,
+      1550.0,
+      34.78,
       "2026-10-25",
       true,
       "lowest eBay ask"
@@ -2344,8 +2355,8 @@
       "The Hobbit",
       1,
       839.85,
-      640.16,
-      -23.78,
+      643.81,
+      -23.34,
       "2026-07-18",
       true,
       "TCGplayer market price"
@@ -2355,8 +2366,8 @@
       "The Hobbit",
       1,
       795.0,
-      640.16,
-      -19.48,
+      643.81,
+      -19.02,
       "2026-08-13",
       true,
       "TCGplayer market price"
@@ -2366,8 +2377,8 @@
       "The Hobbit",
       1,
       666.59,
-      640.16,
-      -3.96,
+      643.81,
+      -3.42,
       "2026-10-31",
       true,
       "TCGplayer market price"
@@ -2377,8 +2388,8 @@
       "The Hobbit",
       1,
       666.55,
-      640.16,
-      -3.96,
+      643.81,
+      -3.41,
       "2026-10-31",
       true,
       "TCGplayer market price"
@@ -2388,8 +2399,8 @@
       "Reality Fracture",
       1,
       641.95,
-      388.63,
-      -39.46,
+      382.8,
+      -40.37,
       "2026-09-07",
       true,
       "TCGplayer market price"
@@ -2421,8 +2432,8 @@
       "Marvel Super Heroes",
       1,
       534.95,
-      435.15,
-      -18.66,
+      436.35,
+      -18.43,
       "2026-06-06",
       true,
       "TCGplayer market price"
@@ -2432,8 +2443,8 @@
       "Marvel Super Heroes",
       1,
       502.33,
-      435.15,
-      -13.37,
+      436.35,
+      -13.13,
       "2026-06-03",
       true,
       "TCGplayer market price"
@@ -2454,8 +2465,8 @@
       "The Hobbit",
       2,
       374.5,
-      265.46,
-      -29.12,
+      279.24,
+      -25.44,
       "2026-09-07",
       true,
       "TCGplayer market price"
@@ -2465,8 +2476,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       337.1,
-      323.88,
-      -3.92,
+      324.16,
+      -3.84,
       "2026-05-16",
       true,
       "TCGplayer market price"
@@ -2476,8 +2487,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       315.64,
-      323.88,
-      2.61,
+      324.16,
+      2.7,
       "2026-10-22",
       true,
       "TCGplayer market price"
@@ -2487,8 +2498,8 @@
       "Vintage / Legacy sealed",
       1,
       300.66,
-      346.82,
-      15.35,
+      346.99,
+      15.41,
       "2026-05-13",
       true,
       "TCGplayer market price"
@@ -2509,8 +2520,8 @@
       "The Hobbit",
       28,
       239.4,
-      141.12,
-      -41.05,
+      140.0,
+      -41.52,
       "2026-08-23",
       true,
       "TCGplayer market price"
@@ -2531,8 +2542,8 @@
       "The Hobbit",
       1,
       207.05,
-      132.73,
-      -35.89,
+      139.62,
+      -32.57,
       "2026-08-18",
       true,
       "TCGplayer market price"
@@ -2542,8 +2553,8 @@
       "The Hobbit",
       1,
       206.26,
-      132.73,
-      -35.65,
+      139.62,
+      -32.31,
       "2026-08-24",
       true,
       "TCGplayer market price"
@@ -2553,8 +2564,8 @@
       "The Hobbit",
       1,
       203.29,
-      132.73,
-      -34.71,
+      139.62,
+      -31.32,
       "2026-05-18",
       true,
       "TCGplayer market price"
@@ -2564,8 +2575,8 @@
       "The Hobbit",
       1,
       197.94,
-      132.73,
-      -32.94,
+      139.62,
+      -29.46,
       "2026-05-13",
       true,
       "TCGplayer market price"
@@ -2586,8 +2597,8 @@
       "Sorcery: Contested Realm",
       1,
       187.2,
-      165.0,
-      -11.86,
+      168.83,
+      -9.81,
       "2026-10-22",
       true,
       "lowest eBay ask"
@@ -2597,8 +2608,8 @@
       "Reality Fracture",
       1,
       149.79,
-      118.8,
-      -20.69,
+      118.97,
+      -20.58,
       "2026-09-08",
       true,
       "TCGplayer market price"
@@ -2619,8 +2630,8 @@
       "March of the Machine",
       1,
       146.89,
-      144.32,
-      -1.75,
+      145.22,
+      -1.14,
       "2026-10-07",
       true,
       "TCGplayer market price"
@@ -2630,7 +2641,7 @@
       "Pokemon",
       1,
       144.97,
-      49.99,
+      49.98,
       -65.52,
       "2026-09-08",
       true,
@@ -2652,8 +2663,8 @@
       "Marvel Super Heroes",
       1,
       127.28,
-      104.94,
-      -17.55,
+      105.31,
+      -17.26,
       "2026-05-30",
       true,
       "TCGplayer market price"
@@ -2663,8 +2674,8 @@
       "Marvel Super Heroes",
       1,
       122.99,
-      102.63,
-      -16.55,
+      103.56,
+      -15.8,
       "2026-06-08",
       true,
       "TCGplayer market price"
@@ -2674,8 +2685,8 @@
       "Secret Lair x MSCHF",
       1,
       119.13,
-      36.31,
-      -69.52,
+      36.02,
+      -69.76,
       "2026-09-02",
       true,
       "TCGplayer market price"
@@ -2685,8 +2696,8 @@
       "Secret Lair x MSCHF",
       1,
       117.1,
-      36.31,
-      -68.99,
+      36.02,
+      -69.24,
       "2026-09-02",
       true,
       "TCGplayer market price"
@@ -2718,8 +2729,8 @@
       "Secret Lair x MSCHF",
       1,
       89.88,
-      36.31,
-      -59.6,
+      36.02,
+      -59.92,
       "2026-09-02",
       true,
       "TCGplayer market price"
@@ -2729,8 +2740,8 @@
       "Secret Lair x MSCHF",
       1,
       87.28,
-      36.31,
-      -58.4,
+      36.02,
+      -58.73,
       "2026-09-02",
       true,
       "TCGplayer market price"
@@ -2740,8 +2751,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       78.38,
-      78.0,
-      -0.48,
+      79.99,
+      2.05,
       "2026-03-23",
       true,
       "lowest eBay ask"
@@ -2762,8 +2773,8 @@
       "The Hobbit",
       1,
       74.89,
-      48.54,
-      -35.18,
+      47.37,
+      -36.75,
       "2026-05-01",
       true,
       "TCGplayer market price"
@@ -2817,8 +2828,8 @@
       "LOTR: Tales of Middle-earth",
       6,
       51.3,
-      83.52,
-      62.81,
+      83.76,
+      63.27,
       "2024-06-06",
       true,
       "lowest eBay ask"
@@ -2828,8 +2839,8 @@
       "Vintage / Legacy sealed",
       1,
       46.74,
-      41.67,
-      -10.85,
+      41.69,
+      -10.8,
       "2026-05-06",
       true,
       "TCGplayer market price"
@@ -2839,8 +2850,8 @@
       "The Hobbit",
       1,
       44.93,
-      51.7,
-      15.07,
+      52.0,
+      15.74,
       "2026-05-01",
       true,
       "TCGplayer market price"
@@ -2850,8 +2861,8 @@
       "The Hobbit",
       1,
       44.93,
-      29.76,
-      -33.76,
+      28.18,
+      -37.28,
       "2026-05-01",
       true,
       "TCGplayer market price"
@@ -2872,8 +2883,8 @@
       "Vintage / Legacy sealed",
       3,
       38.37,
-      38.19,
-      -0.47,
+      38.7,
+      0.86,
       "2025-11-25",
       true,
       "TCGplayer market price"
@@ -2894,8 +2905,8 @@
       "LOTR: Tales of Middle-earth",
       2,
       26.41,
-      34.58,
-      30.94,
+      33.9,
+      28.36,
       "2025-11-25",
       true,
       "TCGplayer market price"
@@ -2905,8 +2916,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       23.99,
-      47.93,
-      99.79,
+      47.98,
+      100.0,
       "2024-11-28",
       true,
       "TCGplayer market price"
@@ -2916,8 +2927,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       21.39,
-      82.95,
-      287.8,
+      80.0,
+      274.01,
       "2024-11-01",
       true,
       "lowest eBay ask"
@@ -2927,8 +2938,8 @@
       "Vintage / Legacy sealed",
       1,
       19.25,
-      12.73,
-      -33.87,
+      12.9,
+      -32.99,
       "2026-05-11",
       true,
       "TCGplayer market price"
@@ -2938,8 +2949,8 @@
       "The Hobbit",
       2,
       14.96,
-      10.08,
-      -32.62,
+      10.0,
+      -33.16,
       "2026-10-17",
       true,
       "TCGplayer market price"
@@ -2949,8 +2960,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       11.72,
-      17.29,
-      47.53,
+      16.95,
+      44.62,
       "2025-11-25",
       true,
       "TCGplayer market price"
@@ -2959,9 +2970,9 @@
   "benchmark": {
     "name": "Sealed Magic booster box index",
     "base_date": "2024-11-01",
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-04",
     "constituents": 245,
-    "since_inception_pct": 49.67,
+    "since_inception_pct": 49.73,
     "first_observation": "2024-02-08",
     "method": "Capped value-weighted, chain-linked index of every Magic booster box priced by TCGplayer (market price; weekly archive from 2024-02-08, daily from 2026-08-28). No box above 10% of the basket; a price that moves more than fivefold between observations is treated as an error. Rebased to the book's inception."
   },
@@ -3151,9 +3162,9 @@
     [
       2026,
       12,
-      0.48,
+      0.28,
       62,
-      -0.07
+      -0.03
     ]
   ],
   "yearly": [
@@ -3169,8 +3180,8 @@
     ],
     [
       2026,
-      56.61,
-      31.01
+      56.3,
+      31.06
     ]
   ],
   "thin_book": 5
