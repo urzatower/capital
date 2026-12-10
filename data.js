@@ -4,9 +4,9 @@
 // Built by 01_Engines/report_engine/capital_site_data.py. Do not hand edit.
 var DATA = {
   summary: {
-    nav: 23463.24, invested: 19986.52, perf_pct: 17.4, positions: 62,
-    marked: 62, marked_pct: 100.0, feed_start: "2024-02-08",
-    mwr_pct: 17.4, mwr_irr_pct: 35.26, twr_pct: 204.96,
+    nav: 23626.46, invested: 20080.31, perf_pct: 17.66, positions: 63,
+    marked: 63, marked_pct: 100.0, feed_start: "2024-02-08",
+    mwr_pct: 17.66, mwr_irr_pct: 35.42, twr_pct: 205.14,
     capital_years: 8616.0, avg_capital: 3435.58, bench_pct: 49.37,
     first_acq: "2024-06-06", inception: "2024-11-01", asof: "2026-12-09"
   },
@@ -110,7 +110,7 @@ var DATA = {
     ["2026-11-29", 23061.94, 19986.52, 15.39, 62, 62, 206.91, 39.72, 49.78], ["2026-12-01", 23184.18, 19986.52, 16.0, 62, 62, 208.53, 40.77, 49.72],
     ["2026-12-02", 23171.57, 19986.52, 15.94, 62, 62, 208.37, 40.32, 49.67], ["2026-12-04", 23127.15, 19986.52, 15.71, 62, 62, 207.78, 39.19, 49.73],
     ["2026-12-05", 23086.94, 19986.52, 15.51, 62, 62, 207.24, 38.41, 49.47], ["2026-12-06", 23079.85, 19986.52, 15.48, 62, 62, 207.15, 38.06, 49.51],
-    ["2026-12-08", 22960.13, 19986.52, 14.88, 62, 62, 205.55, 36.05, 49.46], ["2026-12-09", 22915.29, 19986.52, 14.65, 62, 62, 204.96, 35.26, 49.37]
+    ["2026-12-08", 22960.13, 19986.52, 14.88, 62, 62, 205.55, 36.05, 49.46], ["2026-12-09", 23022.62, 20080.31, 14.65, 62, 63, 205.14, 35.42, 49.37]
   ],
   buckets: [
     ["Vintage / Legacy sealed", 7428.23, 8720.57, 17.4],
@@ -119,9 +119,9 @@ var DATA = {
     ["Marvel Super Heroes", 1287.55, 1081.2, -16.03],
     ["Phyrexia: All Will Be One", 1283.99, 1112.51, -13.36],
     ["Reality Fracture", 791.74, 482.37, -39.07],
-    ["Secret Lair x MSCHF", 413.39, 149.68, -63.79],
+    ["Secret Lair x MSCHF", 507.18, 299.36, -40.98],
     ["Other collectibles", 190.46, 430.0, 125.77],
-    ["Sorcery: Contested Realm", 187.2, 224.99, 20.19],
+    ["Sorcery: Contested Realm", 187.2, 238.53, 27.42],
     ["March of the Machine", 146.89, 145.22, -1.14],
     ["Pokemon", 144.97, 49.99, -65.52],
     ["Marvel's Spider-Man", 78.1, 85.97, 10.08]
@@ -155,7 +155,7 @@ var DATA = {
     ["The Hobbit Play Booster Box", "The Hobbit", 1, 203.29, 138.8, -31.72, "2026-05-18", true, "TCGplayer market price"],
     ["The Hobbit Play Booster Box", "The Hobbit", 1, 197.94, 138.8, -29.88, "2026-05-13", true, "TCGplayer market price"],
     ["World of Warcraft: Forever Collector's Edition", "Other collectibles", 1, 190.46, 430.0, 125.77, "2026-09-15", true, "lowest eBay ask"],
-    ["Sorcery: Contested Realm Beta Edition Booster Box", "Sorcery: Contested Realm", 1, 187.2, 224.99, 20.19, "2026-10-22", true, "lowest eBay ask"],
+    ["Sorcery: Contested Realm Beta Edition Booster Box", "Sorcery: Contested Realm", 1, 187.2, 238.53, 27.42, "2026-10-22", true, "lowest eBay ask"],
     ["Reality Fracture Play Booster Box", "Reality Fracture", 1, 149.79, 119.01, -20.55, "2026-09-08", true, "TCGplayer market price"],
     ["Urza's Legacy Booster Pack", "Vintage / Legacy sealed", 1, 147.93, 138.84, -6.14, "2026-05-13", true, "TCGplayer market price"],
     ["March of the Machine Jumpstart Booster Box", "March of the Machine", 1, 146.89, 145.22, -1.14, "2026-10-07", true, "TCGplayer market price"],
@@ -167,6 +167,7 @@ var DATA = {
     ["Secret Lair x MSCHF - The Zeta Set Booster Pack", "Secret Lair x MSCHF", 1, 117.1, 37.42, -68.04, "2026-09-02", true, "TCGplayer market price"],
     ["Mirrodin Tournament Pack", "Vintage / Legacy sealed", 1, 113.42, 113.19, -0.2, "2026-05-21", true, "TCGplayer market price"],
     ["Legions Theme Deck - Zombies Unleashed", "Vintage / Legacy sealed", 1, 107.0, 134.99, 26.16, "2026-05-21", true, "TCGplayer market price"],
+    ["Secret Lair x MSCHF - The Zeta Set Booster Pack", "Secret Lair x MSCHF", 4, 93.79, 149.68, 59.59, "2026-12-09", true, "TCGplayer market price"],
     ["Secret Lair x MSCHF - The Zeta Set Booster Pack", "Secret Lair x MSCHF", 1, 89.88, 37.42, -58.37, "2026-09-02", true, "TCGplayer market price"],
     ["Secret Lair x MSCHF - The Zeta Set Booster Pack", "Secret Lair x MSCHF", 1, 87.28, 37.42, -57.13, "2026-09-02", true, "TCGplayer market price"],
     ["LOTR Commander Deck 2 + Collector Booster Sample Pack", "LOTR: Tales of Middle-earth", 1, 78.38, 78.0, -0.48, "2026-03-23", true, "lowest eBay ask"],
@@ -190,8 +191,8 @@ var DATA = {
     ["The Hobbit Play Booster Pack (sleeved retail blister)", "The Hobbit", 2, 14.96, 10.1, -32.49, "2026-10-17", true, "TCGplayer market price"],
     ["LOTR Collector Booster Sample Pack", "LOTR: Tales of Middle-earth", 1, 11.72, 16.8, 43.34, "2025-11-25", true, "TCGplayer market price"]
   ],
-  monthly: [[2024, 11, -5.93, 1, 0.65], [2024, 12, 1.41, 2, 0.93], [2025, 1, 22.95, 2, 0.49], [2025, 2, 4.68, 2, 0.25], [2025, 3, 9.09, 2, 1.06], [2025, 4, 4.28, 2, 0.79], [2025, 5, 0.24, 2, 1.03], [2025, 6, 8.87, 2, 1.49], [2025, 7, 11.72, 2, 1.99], [2025, 8, 6.48, 2, 3.18], [2025, 9, 8.02, 2, 1.94], [2025, 10, 0.53, 3, 0.0], [2025, 11, 0.32, 3, -0.28], [2025, 12, -0.31, 6, -0.1], [2026, 1, -2.64, 6, 2.37], [2026, 2, -1.46, 7, 2.45], [2026, 3, 9.11, 7, 3.39], [2026, 4, 3.42, 7, 1.7], [2026, 5, 10.71, 23, 1.3], [2026, 6, 26.09, 27, 5.17], [2026, 7, 4.0, 28, 3.95], [2026, 8, 4.36, 37, 3.45], [2026, 9, 2.64, 44, 2.31], [2026, 10, -4.87, 60, 0.96], [2026, 11, -2.68, 62, 0.46], [2026, 12, -0.64, 62, -0.27]],
-  yearly: [[2024, -4.6, 1.59], [2025, 106.43, 12.44], [2026, 54.86, 30.75]],
+  monthly: [[2024, 11, -5.93, 1, 0.65], [2024, 12, 1.41, 2, 0.93], [2025, 1, 22.95, 2, 0.49], [2025, 2, 4.68, 2, 0.25], [2025, 3, 9.09, 2, 1.06], [2025, 4, 4.28, 2, 0.79], [2025, 5, 0.24, 2, 1.03], [2025, 6, 8.87, 2, 1.49], [2025, 7, 11.72, 2, 1.99], [2025, 8, 6.48, 2, 3.18], [2025, 9, 8.02, 2, 1.94], [2025, 10, 0.53, 3, 0.0], [2025, 11, 0.32, 3, -0.28], [2025, 12, -0.31, 6, -0.1], [2026, 1, -2.64, 6, 2.37], [2026, 2, -1.46, 7, 2.45], [2026, 3, 9.11, 7, 3.39], [2026, 4, 3.42, 7, 1.7], [2026, 5, 10.71, 23, 1.3], [2026, 6, 26.09, 27, 5.17], [2026, 7, 4.0, 28, 3.95], [2026, 8, 4.36, 37, 3.45], [2026, 9, 2.64, 44, 2.31], [2026, 10, -4.87, 60, 0.96], [2026, 11, -2.68, 62, 0.46], [2026, 12, -0.58, 62, -0.27]],
+  yearly: [[2024, -4.6, 1.59], [2025, 106.43, 12.44], [2026, 54.96, 30.75]],
   thin_book: 5,
   benchmark: {"name": "Sealed Magic booster box index", "base_date": "2024-11-01", "as_of": "2026-12-09", "constituents": 245, "since_inception_pct": 49.37, "first_observation": "2024-02-08", "method": "Capped value-weighted, chain-linked index of every Magic booster box priced by TCGplayer (market price; weekly archive from 2024-02-08, daily from 2026-08-28). No box above 10% of the basket; a price that moves more than fivefold between observations is treated as an error. Rebased to the book's inception."}
 };

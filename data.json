@@ -6,19 +6,19 @@
     "source": "portfolio_ledger.json"
   },
   "summary": {
-    "nav": 23463.24,
-    "invested": 19986.52,
-    "perf_pct": 17.4,
-    "positions": 62,
-    "marked": 62,
+    "nav": 23626.46,
+    "invested": 20080.31,
+    "perf_pct": 17.66,
+    "positions": 63,
+    "marked": 63,
     "marked_pct": 100.0,
     "first_acq": "2024-06-06",
     "inception": "2024-11-01",
     "feed_start": "2024-02-08",
     "asof": "2026-12-09",
-    "mwr_pct": 17.4,
-    "mwr_irr_pct": 35.26,
-    "twr_pct": 204.96,
+    "mwr_pct": 17.66,
+    "mwr_irr_pct": 35.42,
+    "twr_pct": 205.14,
     "capital_years": 8616.0,
     "avg_capital": 3435.58,
     "bench_pct": 49.37
@@ -2226,13 +2226,13 @@
     ],
     [
       "2026-12-09",
-      22915.29,
-      19986.52,
+      23022.62,
+      20080.31,
       14.65,
       62,
-      62,
-      204.96,
-      35.26,
+      63,
+      205.14,
+      35.42,
       49.37
     ]
   ],
@@ -2281,9 +2281,9 @@
     ],
     [
       "Secret Lair x MSCHF",
-      413.39,
-      149.68,
-      -63.79
+      507.18,
+      299.36,
+      -40.98
     ],
     [
       "Other collectibles",
@@ -2294,8 +2294,8 @@
     [
       "Sorcery: Contested Realm",
       187.2,
-      224.99,
-      20.19
+      238.53,
+      27.42
     ],
     [
       "March of the Machine",
@@ -2641,8 +2641,8 @@
       "Sorcery: Contested Realm",
       1,
       187.2,
-      224.99,
-      20.19,
+      238.53,
+      27.42,
       "2026-10-22",
       true,
       "lowest eBay ask"
@@ -2765,6 +2765,17 @@
       134.99,
       26.16,
       "2026-05-21",
+      true,
+      "TCGplayer market price"
+    ],
+    [
+      "Secret Lair x MSCHF - The Zeta Set Booster Pack",
+      "Secret Lair x MSCHF",
+      4,
+      93.79,
+      149.68,
+      59.59,
+      "2026-12-09",
       true,
       "TCGplayer market price"
     ],
@@ -3206,7 +3217,7 @@
     [
       2026,
       12,
-      -0.64,
+      -0.58,
       62,
       -0.27
     ]
@@ -3224,7 +3235,7 @@
     ],
     [
       2026,
-      54.86,
+      54.96,
       30.75
     ]
   ],
