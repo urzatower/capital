@@ -210,8 +210,9 @@ function buildCharts(mount) {
   });
   mount.appendChild(tag("p", "note",
     "AUM solid, cumulative subscriptions dashed. One point per date the price feed actually observed a " +
-    "holding, back to " + pts[0][0] + ". A position is valued at the latest observed sale price on or before " +
+    "holding, back to " + pts[0][0] + ". A position is valued at the latest observed price on or before " +
     "each date, at cost on the day it was bought, and at cost throughout if the feed never covered it. " +
+    "Prices are the lowest listed ask from 2026-10-11 and the market price rebased to the first ask before that. " +
     (covered ? "Nothing in the book was covered before " + pts[cov][0] + ", so that stretch is drawn faint." : "")));
 
   /* Exhibit 2 - the two returns, money-weighted and time-weighted */
@@ -267,8 +268,8 @@ function buildCharts(mount) {
     usd(DATA.summary.invested) + " subscribed today, and most of that arrived after May 2026, so the early " +
     "doubling happened on a position too small to move the money. A fund reports both for exactly this reason." +
     (HASB ? " The grey line is the benchmark, the " + DATA.benchmark.name + ": every Magic booster box TCGplayer " +
-      "prices (" + DATA.benchmark.constituents + " today), capped value-weighted and chain-linked from the same " +
-      "price source that marks the book, " + pct(DATA.benchmark.since_inception_pct) + " since inception." : "")));
+      "prices (" + DATA.benchmark.constituents + " today), capped value-weighted and chain-linked on TCGplayer " +
+      "market prices, a different basis from the book's ask marks, " + pct(DATA.benchmark.since_inception_pct) + " since inception." : "")));
 }
 
 /* ---------------------------------------------------------------- tables */
@@ -424,12 +425,12 @@ function buildFacts(tb) {
   factsRow(tb, "Custody", "Self custody, sealed storage");
 
   factsGroup(tb, "Valuation");
-  factsRow(tb, "Marks", "Observed marketplace sale prices only");
+  factsRow(tb, "Marks", "Lowest listed ask on TCGplayer, an offer price");
   factsRow(tb, "Coverage", s.marked + " of " + s.positions + " positions, " + wgt(s.marked_pct) + " of cost basis");
-  factsRow(tb, "Unpriced positions", "Carried at cost, never estimated");
+  factsRow(tb, "Fallbacks", "Market price, then lowest eBay ask. Never carried at cost");
   factsRow(tb, "Frequency", "Daily price collection, marked on refresh");
   factsRow(tb, "Cost basis", "All-in order cost, after discount and tax");
-  factsRow(tb, "Excluded inputs", "Asking prices, dealer bids, single outlier listings");
+  factsRow(tb, "Excluded inputs", "Dealer bids and buylist prices");
   factsRow(tb, "Intramonth path", "None. Month ends only, valued at the latest observation on or before each date");
 
   factsGroup(tb, "Risk");
@@ -454,7 +455,7 @@ function buildFacts(tb) {
       s.inception + ". " + s.positions + " positions and " + k.units +
       " sealed units across " + DATA.buckets.length + " strategy buckets. First acquisition " + s.first_acq +
       ". " + s.marked + " of " + s.positions + " positions, " + wgt(s.marked_pct) +
-      " of cost basis, are marked to observed market prices or, where a product has no sale history yet, to the lowest public ask; the rest are carried at cost.";
+      " of cost basis, are marked to the lowest listed ask or, where none is current, to the market price or the lowest eBay ask; the rest are carried at cost.";
   }
 
   var charts = document.getElementById("charts");
