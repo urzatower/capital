@@ -6,17 +6,17 @@
     "source": "portfolio_ledger.json"
   },
   "summary": {
-    "nav": 23560.0,
-    "invested": 20080.31,
-    "perf_pct": 17.33,
-    "positions": 63,
-    "marked": 63,
+    "nav": 24318.89,
+    "invested": 21076.17,
+    "perf_pct": 15.39,
+    "positions": 64,
+    "marked": 64,
     "marked_pct": 100.0,
     "first_acq": "2024-06-06",
     "inception": "2024-11-01",
     "feed_start": "2024-02-08",
     "asof": "2026-12-12",
-    "mwr_pct": 17.33,
+    "mwr_pct": 15.39,
     "mwr_irr_pct": 34.73,
     "twr_pct": 204.4,
     "capital_years": 8781.0,
@@ -2248,11 +2248,11 @@
     ],
     [
       "2026-12-12",
-      23022.71,
-      20080.31,
-      14.65,
+      24018.57,
+      21076.17,
+      13.96,
       63,
-      63,
+      64,
       204.4,
       34.73,
       49.36
@@ -2267,9 +2267,9 @@
   "buckets": [
     [
       "Vintage / Legacy sealed",
-      7428.23,
-      8729.79,
-      17.52
+      8424.09,
+      9488.68,
+      12.64
     ],
     [
       "The Hobbit",
@@ -2404,6 +2404,17 @@
       "2026-10-24",
       true,
       "lowest eBay ask"
+    ],
+    [
+      "Chronicles Booster Box",
+      "Vintage / Legacy sealed",
+      1,
+      995.86,
+      758.89,
+      -23.8,
+      "2026-12-12",
+      true,
+      "TCGplayer market price"
     ],
     [
       "Revised Edition Starter Deck",

@@ -4,9 +4,9 @@
 // Built by 01_Engines/report_engine/capital_site_data.py. Do not hand edit.
 var DATA = {
   summary: {
-    nav: 23560.0, invested: 20080.31, perf_pct: 17.33, positions: 63,
-    marked: 63, marked_pct: 100.0, feed_start: "2024-02-08",
-    mwr_pct: 17.33, mwr_irr_pct: 34.73, twr_pct: 204.4,
+    nav: 24318.89, invested: 21076.17, perf_pct: 15.39, positions: 64,
+    marked: 64, marked_pct: 100.0, feed_start: "2024-02-08",
+    mwr_pct: 15.39, mwr_irr_pct: 34.73, twr_pct: 204.4,
     capital_years: 8781.0, avg_capital: 3489.95, bench_pct: 49.36,
     first_acq: "2024-06-06", inception: "2024-11-01", asof: "2026-12-12"
   },
@@ -111,10 +111,10 @@ var DATA = {
     ["2026-12-02", 23171.57, 19986.52, 15.94, 62, 62, 208.37, 40.32, 49.67], ["2026-12-04", 23127.15, 19986.52, 15.71, 62, 62, 207.78, 39.19, 49.73],
     ["2026-12-05", 23086.94, 19986.52, 15.51, 62, 62, 207.24, 38.41, 49.47], ["2026-12-06", 23079.85, 19986.52, 15.48, 62, 62, 207.15, 38.06, 49.51],
     ["2026-12-08", 22960.13, 19986.52, 14.88, 62, 62, 205.55, 36.05, 49.46], ["2026-12-09", 23022.62, 20080.31, 14.65, 62, 63, 205.14, 35.42, 49.37],
-    ["2026-12-11", 23035.23, 20080.31, 14.72, 63, 63, 204.57, 35.11, 49.38], ["2026-12-12", 23022.71, 20080.31, 14.65, 63, 63, 204.4, 34.73, 49.36]
+    ["2026-12-11", 23035.23, 20080.31, 14.72, 63, 63, 204.57, 35.11, 49.38], ["2026-12-12", 24018.57, 21076.17, 13.96, 63, 64, 204.4, 34.73, 49.36]
   ],
   buckets: [
-    ["Vintage / Legacy sealed", 7428.23, 8729.79, 17.52],
+    ["Vintage / Legacy sealed", 8424.09, 9488.68, 12.64],
     ["The Hobbit", 4576.14, 3436.73, -24.9],
     ["LOTR: Tales of Middle-earth", 3457.86, 7462.05, 115.8],
     ["Marvel Super Heroes", 1287.55, 1069.55, -16.93],
@@ -133,6 +133,7 @@ var DATA = {
     ["Fourth Edition Booster Box", "Vintage / Legacy sealed", 1, 1150.0, 1550.0, 34.78, "2026-10-25", true, "lowest eBay ask"],
     ["Urza's Legacy Theme Deck Display (12 decks, sealed)", "Vintage / Legacy sealed", 1, 1070.0, 1500.0, 40.19, "2026-10-12", true, "lowest eBay ask"],
     ["Pro Tour Collector Set, Inaugural Edition (1996, New York City, factory sealed)", "Vintage / Legacy sealed", 1, 1050.0, 1199.96, 14.28, "2026-10-24", true, "lowest eBay ask"],
+    ["Chronicles Booster Box", "Vintage / Legacy sealed", 1, 995.86, 758.89, -23.8, "2026-12-12", true, "TCGplayer market price"],
     ["Revised Edition Starter Deck", "Vintage / Legacy sealed", 1, 864.03, 977.97, 13.19, "2026-10-16", true, "TCGplayer market price"],
     ["The Hobbit Collector Booster Display", "The Hobbit", 1, 839.85, 582.4, -30.65, "2026-07-18", true, "TCGplayer market price"],
     ["The Hobbit Collector Booster Box", "The Hobbit", 1, 795.0, 582.4, -26.74, "2026-08-13", true, "TCGplayer market price"],
