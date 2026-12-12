@@ -6,9 +6,9 @@
     "source": "portfolio_ledger.json"
   },
   "summary": {
-    "nav": 24318.89,
+    "nav": 24572.98,
     "invested": 21076.17,
-    "perf_pct": 15.39,
+    "perf_pct": 16.59,
     "positions": 64,
     "marked": 64,
     "marked_pct": 100.0,
@@ -16,7 +16,7 @@
     "inception": "2024-11-01",
     "feed_start": "2024-02-08",
     "asof": "2026-12-12",
-    "mwr_pct": 15.39,
+    "mwr_pct": 16.59,
     "mwr_irr_pct": 34.73,
     "twr_pct": 204.4,
     "capital_years": 8781.0,
@@ -2268,8 +2268,8 @@
     [
       "Vintage / Legacy sealed",
       8424.09,
-      9488.68,
-      12.64
+      9742.77,
+      15.65
     ],
     [
       "The Hobbit",
@@ -2410,11 +2410,11 @@
       "Vintage / Legacy sealed",
       1,
       995.86,
-      758.89,
-      -23.8,
+      1012.98,
+      1.72,
       "2026-12-12",
       true,
-      "TCGplayer market price"
+      "TCGplayer lowest ask"
     ],
     [
       "Revised Edition Starter Deck",

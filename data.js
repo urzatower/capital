@@ -4,9 +4,9 @@
 // Built by 01_Engines/report_engine/capital_site_data.py. Do not hand edit.
 var DATA = {
   summary: {
-    nav: 24318.89, invested: 21076.17, perf_pct: 15.39, positions: 64,
+    nav: 24572.98, invested: 21076.17, perf_pct: 16.59, positions: 64,
     marked: 64, marked_pct: 100.0, feed_start: "2024-02-08",
-    mwr_pct: 15.39, mwr_irr_pct: 34.73, twr_pct: 204.4,
+    mwr_pct: 16.59, mwr_irr_pct: 34.73, twr_pct: 204.4,
     capital_years: 8781.0, avg_capital: 3489.95, bench_pct: 49.36,
     first_acq: "2024-06-06", inception: "2024-11-01", asof: "2026-12-12"
   },
@@ -114,7 +114,7 @@ var DATA = {
     ["2026-12-11", 23035.23, 20080.31, 14.72, 63, 63, 204.57, 35.11, 49.38], ["2026-12-12", 24018.57, 21076.17, 13.96, 63, 64, 204.4, 34.73, 49.36]
   ],
   buckets: [
-    ["Vintage / Legacy sealed", 8424.09, 9488.68, 12.64],
+    ["Vintage / Legacy sealed", 8424.09, 9742.77, 15.65],
     ["The Hobbit", 4576.14, 3436.73, -24.9],
     ["LOTR: Tales of Middle-earth", 3457.86, 7462.05, 115.8],
     ["Marvel Super Heroes", 1287.55, 1069.55, -16.93],
@@ -133,7 +133,7 @@ var DATA = {
     ["Fourth Edition Booster Box", "Vintage / Legacy sealed", 1, 1150.0, 1550.0, 34.78, "2026-10-25", true, "lowest eBay ask"],
     ["Urza's Legacy Theme Deck Display (12 decks, sealed)", "Vintage / Legacy sealed", 1, 1070.0, 1500.0, 40.19, "2026-10-12", true, "lowest eBay ask"],
     ["Pro Tour Collector Set, Inaugural Edition (1996, New York City, factory sealed)", "Vintage / Legacy sealed", 1, 1050.0, 1199.96, 14.28, "2026-10-24", true, "lowest eBay ask"],
-    ["Chronicles Booster Box", "Vintage / Legacy sealed", 1, 995.86, 758.89, -23.8, "2026-12-12", true, "TCGplayer market price"],
+    ["Chronicles Booster Box", "Vintage / Legacy sealed", 1, 995.86, 1012.98, 1.72, "2026-12-12", true, "TCGplayer lowest ask"],
     ["Revised Edition Starter Deck", "Vintage / Legacy sealed", 1, 864.03, 977.97, 13.19, "2026-10-16", true, "TCGplayer market price"],
     ["The Hobbit Collector Booster Display", "The Hobbit", 1, 839.85, 582.4, -30.65, "2026-07-18", true, "TCGplayer market price"],
     ["The Hobbit Collector Booster Box", "The Hobbit", 1, 795.0, 582.4, -26.74, "2026-08-13", true, "TCGplayer market price"],
