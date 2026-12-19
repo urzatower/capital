@@ -1,26 +1,26 @@
 {
   "meta": {
     "name": "Urza Tower Capital LP",
-    "asof": "2026-12-18",
+    "asof": "2026-12-19",
     "currency": "USD",
     "source": "portfolio_ledger.json"
   },
   "summary": {
-    "nav": 24523.27,
+    "nav": 24065.02,
     "invested": 21076.17,
-    "perf_pct": 16.36,
+    "perf_pct": 14.18,
     "positions": 64,
     "marked": 64,
     "marked_pct": 100.0,
     "first_acq": "2024-06-06",
     "inception": "2024-11-01",
     "feed_start": "2024-02-08",
-    "asof": "2026-12-18",
-    "mwr_pct": 16.36,
-    "mwr_irr_pct": 39.3,
-    "twr_pct": 202.7,
-    "capital_years": 9127.0,
-    "avg_capital": 3603.93,
+    "asof": "2026-12-19",
+    "mwr_pct": 14.18,
+    "mwr_irr_pct": 34.17,
+    "twr_pct": 197.53,
+    "capital_years": 9185.0,
+    "avg_capital": 3622.92,
     "bench_pct": 49.86
   },
   "series_columns": [
@@ -2300,6 +2300,17 @@
       202.7,
       39.3,
       49.86
+    ],
+    [
+      "2026-12-19",
+      24108.12,
+      21076.17,
+      14.39,
+      64,
+      64,
+      197.53,
+      34.17,
+      49.86
     ]
   ],
   "buckets_columns": [
@@ -2312,44 +2323,44 @@
     [
       "Vintage / Legacy sealed",
       8424.09,
-      9892.34,
-      17.43
+      9852.62,
+      16.96
     ],
     [
       "The Hobbit",
       4576.14,
-      3459.89,
-      -24.39
+      3408.3,
+      -25.52
     ],
     [
       "LOTR: Tales of Middle-earth",
       3457.86,
-      7170.44,
-      107.37
+      6794.11,
+      96.48
     ],
     [
       "Marvel Super Heroes",
       1287.55,
-      1058.75,
-      -17.77
+      1048.08,
+      -18.6
     ],
     [
       "Phyrexia: All Will Be One",
       1283.99,
-      1126.31,
-      -12.28
+      1164.99,
+      -9.27
     ],
     [
       "Reality Fracture",
       791.74,
-      472.92,
-      -40.27
+      459.91,
+      -41.91
     ],
     [
       "Secret Lair x MSCHF",
       507.18,
-      389.52,
-      -23.2
+      383.92,
+      -24.3
     ],
     [
       "Other collectibles",
@@ -2378,8 +2389,8 @@
     [
       "Marvel's Spider-Man",
       78.1,
-      91.98,
-      17.77
+      91.97,
+      17.76
     ]
   ],
   "holdings_columns": [
@@ -2399,8 +2410,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       2591.93,
-      6150.0,
-      137.27,
+      5803.0,
+      123.89,
       "2025-09-29",
       true,
       "TCGplayer lowest ask"
@@ -2410,8 +2421,8 @@
       "Phyrexia: All Will Be One",
       1,
       1283.99,
-      1126.31,
-      -12.28,
+      1164.99,
+      -9.27,
       "2026-10-10",
       true,
       "TCGplayer lowest ask"
@@ -2476,8 +2487,8 @@
       "The Hobbit",
       1,
       839.85,
-      574.96,
-      -31.54,
+      562.0,
+      -33.08,
       "2026-07-18",
       true,
       "TCGplayer lowest ask"
@@ -2487,8 +2498,8 @@
       "The Hobbit",
       1,
       795.0,
-      574.96,
-      -27.68,
+      562.0,
+      -29.31,
       "2026-08-13",
       true,
       "TCGplayer lowest ask"
@@ -2498,8 +2509,8 @@
       "The Hobbit",
       1,
       666.59,
-      574.96,
-      -13.75,
+      562.0,
+      -15.69,
       "2026-10-31",
       true,
       "TCGplayer lowest ask"
@@ -2509,8 +2520,8 @@
       "The Hobbit",
       1,
       666.55,
-      574.96,
-      -13.74,
+      562.0,
+      -15.69,
       "2026-10-31",
       true,
       "TCGplayer lowest ask"
@@ -2520,8 +2531,8 @@
       "Reality Fracture",
       1,
       641.95,
-      352.98,
-      -45.01,
+      339.99,
+      -47.04,
       "2026-09-07",
       true,
       "TCGplayer lowest ask"
@@ -2553,8 +2564,8 @@
       "Marvel Super Heroes",
       1,
       534.95,
-      421.55,
-      -21.2,
+      420.0,
+      -21.49,
       "2026-06-06",
       true,
       "TCGplayer lowest ask"
@@ -2564,8 +2575,8 @@
       "Marvel Super Heroes",
       1,
       502.33,
-      421.55,
-      -16.08,
+      420.0,
+      -16.39,
       "2026-06-03",
       true,
       "TCGplayer lowest ask"
@@ -2597,8 +2608,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       337.1,
-      324.9,
-      -3.62,
+      310.22,
+      -7.97,
       "2026-05-16",
       true,
       "TCGplayer lowest ask"
@@ -2608,8 +2619,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       315.64,
-      324.9,
-      2.93,
+      310.22,
+      -1.72,
       "2026-10-22",
       true,
       "TCGplayer lowest ask"
@@ -2630,8 +2641,8 @@
       "Vintage / Legacy sealed",
       1,
       288.89,
-      268.5,
-      -7.06,
+      268.99,
+      -6.89,
       "2026-05-13",
       true,
       "TCGplayer lowest ask"
@@ -2641,8 +2652,8 @@
       "The Hobbit",
       28,
       239.4,
-      166.32,
-      -30.53,
+      167.72,
+      -29.94,
       "2026-08-23",
       true,
       "TCGplayer lowest ask"
@@ -2652,8 +2663,8 @@
       "Vintage / Legacy sealed",
       1,
       207.58,
-      175.0,
-      -15.7,
+      135.99,
+      -34.49,
       "2026-08-08",
       true,
       "lowest eBay ask"
@@ -2729,8 +2740,8 @@
       "Reality Fracture",
       1,
       149.79,
-      119.94,
-      -19.93,
+      119.92,
+      -19.94,
       "2026-09-08",
       true,
       "TCGplayer lowest ask"
@@ -2795,8 +2806,8 @@
       "Marvel Super Heroes",
       1,
       122.99,
-      112.66,
-      -8.4,
+      105.09,
+      -14.55,
       "2026-06-08",
       true,
       "TCGplayer lowest ask"
@@ -2806,8 +2817,8 @@
       "Secret Lair x MSCHF",
       1,
       119.13,
-      48.69,
-      -59.13,
+      47.99,
+      -59.72,
       "2026-09-02",
       true,
       "TCGplayer lowest ask"
@@ -2817,8 +2828,8 @@
       "Secret Lair x MSCHF",
       1,
       117.1,
-      48.69,
-      -58.42,
+      47.99,
+      -59.02,
       "2026-09-02",
       true,
       "TCGplayer lowest ask"
@@ -2850,8 +2861,8 @@
       "Secret Lair x MSCHF",
       4,
       93.79,
-      194.76,
-      107.66,
+      191.96,
+      104.67,
       "2026-12-09",
       true,
       "TCGplayer lowest ask"
@@ -2861,8 +2872,8 @@
       "Secret Lair x MSCHF",
       1,
       89.88,
-      48.69,
-      -45.83,
+      47.99,
+      -46.61,
       "2026-09-02",
       true,
       "TCGplayer lowest ask"
@@ -2872,8 +2883,8 @@
       "Secret Lair x MSCHF",
       1,
       87.28,
-      48.69,
-      -44.21,
+      47.99,
+      -45.02,
       "2026-09-02",
       true,
       "TCGplayer lowest ask"
@@ -2894,8 +2905,8 @@
       "Marvel's Spider-Man",
       1,
       78.1,
-      91.98,
-      17.77,
+      91.97,
+      17.76,
       "2026-02-16",
       true,
       "TCGplayer lowest ask"
@@ -2905,8 +2916,8 @@
       "The Hobbit",
       1,
       74.89,
-      56.0,
-      -25.22,
+      54.98,
+      -26.59,
       "2026-05-01",
       true,
       "TCGplayer lowest ask"
@@ -2982,8 +2993,8 @@
       "The Hobbit",
       1,
       44.93,
-      59.53,
-      32.49,
+      59.49,
+      32.41,
       "2026-05-01",
       true,
       "TCGplayer lowest ask"
@@ -2993,8 +3004,8 @@
       "The Hobbit",
       1,
       44.93,
-      41.98,
-      -6.57,
+      41.79,
+      -6.99,
       "2026-05-01",
       true,
       "TCGplayer lowest ask"
@@ -3026,8 +3037,8 @@
       "Vintage / Legacy sealed",
       1,
       26.74,
-      25.9,
-      -3.14,
+      24.7,
+      -7.63,
       "2026-05-11",
       true,
       "lowest eBay ask"
@@ -3037,8 +3048,8 @@
       "LOTR: Tales of Middle-earth",
       2,
       26.41,
-      35.48,
-      34.34,
+      35.5,
+      34.42,
       "2025-11-25",
       true,
       "TCGplayer lowest ask"
@@ -3081,8 +3092,8 @@
       "The Hobbit",
       2,
       14.96,
-      11.88,
-      -20.59,
+      11.98,
+      -19.92,
       "2026-10-17",
       true,
       "TCGplayer lowest ask"
@@ -3092,8 +3103,8 @@
       "LOTR: Tales of Middle-earth",
       1,
       11.72,
-      17.74,
-      51.37,
+      17.75,
+      51.45,
       "2025-11-25",
       true,
       "TCGplayer lowest ask"
@@ -3102,8 +3113,8 @@
   "benchmark": {
     "name": "Sealed Magic booster box index",
     "base_date": "2024-11-01",
-    "as_of": "2026-12-18",
-    "constituents": 245,
+    "as_of": "2026-12-19",
+    "constituents": 247,
     "since_inception_pct": 49.86,
     "first_observation": "2024-02-08",
     "method": "Capped value-weighted, chain-linked index of every Magic booster box priced by TCGplayer (market price; weekly archive from 2024-02-08, daily from 2026-08-28). No box above 10% of the basket; a price that moves more than fivefold between observations is treated as an error. Rebased to the book's inception."
@@ -3294,7 +3305,7 @@
     [
       2026,
       12,
-      -2.57,
+      -4.23,
       64,
       0.05
     ]
@@ -3312,7 +3323,7 @@
     ],
     [
       2026,
-      52.06,
+      49.47,
       31.17
     ]
   ],
